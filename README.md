@@ -1,2 +1,2 @@
-# Artificial-Inteligence
-Artificial   Intelligence  (related topics)
+# Artificial Inteligence -- ML
+### knowledge building using code
