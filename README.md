@@ -1,2 +1,2 @@
-# Artificial Inteligence, First Edition
+# Artificial Intelligence, First Edition
 ### knowledge building using code
